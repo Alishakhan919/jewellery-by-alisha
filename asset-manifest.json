@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/jewellery-by-alisha/static/css/main.3b71cc2a.css",
+    "main.js": "/jewellery-by-alisha/static/js/main.7fbcd689.js",
+    "index.html": "/jewellery-by-alisha/index.html",
+    "main.3b71cc2a.css.map": "/jewellery-by-alisha/static/css/main.3b71cc2a.css.map",
+    "main.7fbcd689.js.map": "/jewellery-by-alisha/static/js/main.7fbcd689.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.7fbcd689.js"
+  ]
+}
